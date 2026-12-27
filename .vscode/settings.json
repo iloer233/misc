@@ -1,0 +1,58 @@
+{
+  "rust-analyzer.linkedProjects": [
+    "folder-size/rust_version/Cargo.toml",
+    "fetch-http/Cargo.toml"
+  ],
+  "rust-analyzer.files.exclude": [
+    ".git",
+    "node_modules",
+    "target",
+    "dist",
+    "build"
+  ],
+  "rust-analyzer.check.command": "clippy",
+  "files.watcherExclude": {
+    "**/target/**": true,
+    "**/node_modules/**": true,
+    "**/.venv/**": true,
+    "**/__pycache__/**": true,
+    "**/obj/**": true,
+    "**/publish/**": true,
+    "**/build/**": true
+  },
+  "search.exclude": {
+    "**/target/**": true,
+    "**/node_modules/**": true,
+    "**/.venv/**": true,
+    "**/__pycache__/**": true,
+    "**/obj/**": true,
+    "**/publish/**": true,
+    "**/build/**": true,
+    "**/*.lock": true,
+    "fetch-http/c_version/third_party/**": true
+  },
+  "files.exclude": {
+    "**/__pycache__": true,
+    "**/obj": true,
+    "**/publish": true
+  },
+  "files.encoding": "utf8",
+  "files.trimTrailingWhitespace": true,
+  "files.insertFinalNewline": true,
+  "[rust]": {
+    "editor.formatOnSave": true,
+    "editor.defaultFormatter": "rust-lang.rust-analyzer"
+  },
+  "[go]": {
+    "editor.formatOnSave": true,
+    "editor.defaultFormatter": "golang.go"
+  },
+  "[zig]": {
+    "editor.formatOnSave": true,
+    "editor.defaultFormatter": "ziglang.vscode-zig"
+  },
+  "[csharp]": {
+    "editor.formatOnSave": true,
+    "editor.defaultFormatter": "ms-dotnettools.csharp"
+  }
+}
