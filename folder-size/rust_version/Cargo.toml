@@ -1,0 +1,8 @@
+[package]
+name = "folder_size"
+version = "0.1.0"
+edition = "2024"
+
+[[bin]]
+name = "folder_size"
+path = "src/main.rs"
